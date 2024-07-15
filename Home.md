@@ -1,4 +1,6 @@
-Welcome to the Purithm_Server wiki!
+# 💜 Purithm_Server 위키입니다 💜
+
+## 📝 메모
 
 <details>
   <summary>GitHub Actions 설정할 때 runs on 설정</summary>
@@ -11,4 +13,9 @@ Welcome to the Purithm_Server wiki!
 Self Hosted로 등록하면 EC2 서버에 Self Hosted 관련 runner를 실행해줘야 하는데 서버에 이런걸 실행시키고 싶지 않았다.
 계속 백그라운드로 돌고 있어야 하는데 계속 그럼 메모리 써야하지 않나? 그래서 관련 글에 swap 메모리 설정 해야한다는 이야기가 있었던 것 같다.
 
+</details>
+
+
+<details>
+  <summary>Spring Security 왜 썼나</summary>
 </details>
