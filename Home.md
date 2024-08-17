@@ -1,4 +1,4 @@
-# 💜 Purithm_Server 위키입니다 💜
+# Purithm_Server
 
 ## 📝 메모
 
